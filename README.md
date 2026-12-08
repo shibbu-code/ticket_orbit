@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TICKET ORBIT — Part 1: Smart Booking & Dynamic Seat Management System
 
 > **Beyond Ticket Booking, Towards Intelligent Railway Travel.**
@@ -118,3 +119,6 @@ uvicorn app.main:app --host 127.0.0.1 --port 8000
   - `GET/POST/PUT/PATCH /api/admin/vendors`
 - **Simulated Revenue & Financial Reports**: `GET /api/admin/revenue/overview`, `/revenue/transactions`, `POST /api/admin/reports/generate`, `GET /api/admin/reports`, `GET /api/admin/reports/:id/download` (supports **PDF**, **CSV**, and **XLSX** exports).
 - **Audit Logs & System Monitoring**: `GET /api/admin/audit-logs`, `GET /api/admin/system/health`, `GET /api/admin/system/logs`, protected by `express-rate-limit`.
+=======
+# ticket_orbit
+>>>>>>> 7d423ca08fd3a99518990540c98ced2700f5d587
